@@ -1,0 +1,11 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Feast · Delhi kitchens</title><link rel="stylesheet" href="css/style.css"><script src="js/app.js" defer></script></head>
+<body><header><nav><strong>feast<span>.</span></strong><label class="location">Deliver to <select id="zone" aria-label="Delivery area"></select></label><button id="browse" class="tab chosen">Menu</button><button id="history" class="tab">My orders</button><button id="bag">Bag · 0</button></nav></header>
+<main><div id="menu"><section class="intro"><div><small>DELHI · LOCAL KITCHENS</small><h1>What’s cooking?</h1></div><input id="search" type="search" aria-label="Search" placeholder="Search dishes or restaurants"></section>
+<section class="filters" id="filters"><button class="chosen">All kitchens</button></section>
+<div class="layout"><div><div class="row"><h2 id="heading">On the menu</h2><label class="veg"><input type="checkbox" id="veg"> Vegetarian only</label></div><div id="dishes"></div><p id="empty" hidden>No dishes match. Try another search or kitchen.</p></div>
+<aside id="cart"><div class="row"><h2>Your bag</h2><span id="count"></span></div><div id="lines"></div><div id="totals" hidden><div class="row">Subtotal<b id="subtotal"></b></div><div class="row">Delivery<b id="fee"></b></div><div class="row total">Total<b id="total"></b></div>
+<label>Checkout simulation<select id="scenario"><option value="success">Successful delivery</option><option value="retry">Payment timeout + retry</option><option value="declined">Payment declined</option><option value="rejected">Kitchen unavailable + refund</option></select></label>
+<button id="checkout">Place order →</button></div><p class="note">Simulation only · No real payments or deliveries</p></aside></div></div>
+<section hidden id="orders"><div class="row"><h1>My orders</h1><span id="connection"></span></div><div id="orderList"></div></section>
+<footer>Feast · Local delivery simulator <a href="/docs">API docs ↗</a></footer></main><div id="toast" role="status" hidden></div></body></html>
